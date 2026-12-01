@@ -13,7 +13,7 @@ require (
 	github.com/dogmatiq/cosyne v0.4.0
 	github.com/dogmatiq/dyad v1.0.0
 	github.com/dogmatiq/enginekit v0.32.0
-	github.com/dogmatiq/protobuf v0.15.1
+	github.com/dogmatiq/protobuf v0.15.2
 	github.com/google/go-cmp v0.7.0
 	github.com/google/uuid v1.6.0
 	github.com/jackc/pgx/v5 v5.13.0
